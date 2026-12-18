@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+instance/
+
+
+.env*
+*.db*
+*.sqlite*
+*.log
+*.xlsx
+backups/
+.pytest_cache/
+*.pyc
